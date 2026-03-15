@@ -1,0 +1,19 @@
+{
+  "name": "aei",
+  "version": "0.1.0",
+  "description": "Agentic Enterprise Intelligence Solution",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "keywords": [],
+  "license": "PRIVATE",
+  "dependencies": {
+    "@slack/bolt": "^4.1.0",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
